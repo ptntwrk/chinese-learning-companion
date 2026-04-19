@@ -209,7 +209,7 @@ export default function ChineseCompanion() {
   const recognitionRef = useRef(null);
 
   const saveKey = () => {
-    const k = {apiKey};
+    const k = keyInput.trim();
     if (!k) return;
     localStorage.setItem("groq_key", k);
     setApiKey(k);
